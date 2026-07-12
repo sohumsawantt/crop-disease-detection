@@ -1,0 +1,16 @@
+Training log — crop subset: ['Tomato', 'Corn_(maize)']
+Classes (14): ['Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot', 'Corn_(maize)___Common_rust_', 'Corn_(maize)___Northern_Leaf_Blight', 'Corn_(maize)___healthy', 'Tomato___Bacterial_spot', 'Tomato___Early_blight', 'Tomato___Late_blight', 'Tomato___Leaf_Mold', 'Tomato___Septoria_leaf_spot', 'Tomato___Spider_mites Two-spotted_spider_mite', 'Tomato___Target_Spot', 'Tomato___Tomato_Yellow_Leaf_Curl_Virus', 'Tomato___Tomato_mosaic_virus', 'Tomato___healthy']
+Device: cuda
+
+=== Training mobilenet_v2 (batch_size=32) ===
+[mobilenet_v2] Epoch 1/25 train_loss=0.5982 train_acc=0.8252 val_loss=0.3276 val_acc=0.9027 lr=1.00e-03 time=105.8s
+[mobilenet_v2] Epoch 2/25 train_loss=0.3122 train_acc=0.8983 val_loss=0.2448 val_acc=0.9205 lr=1.00e-03 time=93.1s
+[mobilenet_v2] Epoch 3/25 train_loss=0.2668 train_acc=0.9068 val_loss=0.2215 val_acc=0.9277 lr=1.00e-03 time=92.0s
+[mobilenet_v2] Epoch 4/25 train_loss=0.2579 train_acc=0.9128 val_loss=0.1904 val_acc=0.9409 lr=1.00e-03 time=100.4s
+[mobilenet_v2] Epoch 5/25 train_loss=0.2463 train_acc=0.9144 val_loss=0.1844 val_acc=0.9482 lr=1.00e-03 time=97.4s
+[mobilenet_v2] Epoch 6/25 train_loss=0.2432 train_acc=0.9174 val_loss=0.1696 val_acc=0.9468 lr=1.00e-03 time=92.5s
+[mobilenet_v2] Epoch 7/25 train_loss=0.2235 train_acc=0.9214 val_loss=0.1925 val_acc=0.9345 lr=1.00e-03 time=89.2s
+[mobilenet_v2] Epoch 8/25 train_loss=0.2257 train_acc=0.9211 val_loss=0.1868 val_acc=0.9336 lr=1.00e-03 time=91.7s
+[mobilenet_v2] Epoch 9/25 train_loss=0.2292 train_acc=0.9210 val_loss=0.1871 val_acc=0.9391 lr=5.00e-04 time=96.6s
+[mobilenet_v2] Epoch 10/25 train_loss=0.2047 train_acc=0.9287 val_loss=0.1600 val_acc=0.9505 lr=5.00e-04 time=100.4s
+[mobilenet_v2] Epoch 11/25 train_loss=0.2098 train_acc=0.9271 val_loss=0.1516 val_acc=0.9586 lr=5.00e-04 time=99.9s
